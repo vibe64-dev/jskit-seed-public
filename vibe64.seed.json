@@ -1,0 +1,17 @@
+{
+  "schema": "vibe64.seed",
+  "schemaVersion": 1,
+  "id": "jskit-public",
+  "name": "Public",
+  "tagline": "A public experience for everyone",
+  "description": "Visitors can open and use the app without creating an account. A natural fit for public tools, directories, content and landing experiences.",
+  "kind": "foundation",
+  "repository": "vibe64-dev/jskit-seed-public",
+  "basedOn": null,
+  "icon": "web",
+  "capabilities": {
+    "authentication": "none",
+    "database": "none",
+    "workspaces": false
+  }
+}
