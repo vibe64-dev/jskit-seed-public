@@ -4,8 +4,7 @@
   "projectType": "jskit",
   "config": {
     "github_pr_merge_method": "merge",
-    "jskit_auth_local_backend": "file",
-    "jskit_auth_provider": "local",
-    "jskit_database_runtime": "none"
+    "jskit_database_runtime": "none",
+    "jskit_users": "none"
   }
 }
