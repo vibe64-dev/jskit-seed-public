@@ -33,7 +33,7 @@
     },
     "@jskit-ai/shell-web": {
       "packageId": "@jskit-ai/shell-web",
-      "version": "0.1.125",
+      "version": "0.1.127",
       "source": {
         "type": "npm-installed-package",
         "packagePath": "node_modules/@jskit-ai/shell-web",
@@ -44,12 +44,12 @@
           "dependencies": {
             "@jskit-ai/kernel": {
               "hadPrevious": true,
-              "previousValue": "0.1.124",
+              "previousValue": "0.1.126",
               "value": "0.x"
             },
             "@jskit-ai/shell-web": {
               "hadPrevious": true,
-              "previousValue": "0.1.125",
+              "previousValue": "0.1.127",
               "value": "0.x"
             }
           },
@@ -261,8 +261,8 @@
         "migrations": []
       },
       "options": {},
-      "installedAt": "2026-07-20T15:18:37.755Z",
-      "migrationSyncVersion": "0.1.125"
+      "installedAt": "2026-07-22T16:32:10.448Z",
+      "migrationSyncVersion": "0.1.127"
     }
   },
   "managed": {
