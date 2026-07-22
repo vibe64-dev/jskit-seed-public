@@ -33,7 +33,7 @@
     },
     "@jskit-ai/shell-web": {
       "packageId": "@jskit-ai/shell-web",
-      "version": "0.1.129",
+      "version": "0.1.130",
       "source": {
         "type": "npm-installed-package",
         "packagePath": "node_modules/@jskit-ai/shell-web",
@@ -41,18 +41,7 @@
       },
       "managed": {
         "packageJson": {
-          "dependencies": {
-            "@jskit-ai/kernel": {
-              "hadPrevious": true,
-              "previousValue": "0.1.128",
-              "value": "0.x"
-            },
-            "@jskit-ai/shell-web": {
-              "hadPrevious": true,
-              "previousValue": "0.1.129",
-              "value": "0.x"
-            }
-          },
+          "dependencies": {},
           "devDependencies": {},
           "scripts": {}
         },
@@ -251,7 +240,7 @@
             "ownership": "app",
             "hash": "e5ebd81b0b58ea445a2ace51e8ad32f00eadb0b84aa355450d4fc12e57ce1842",
             "hadPrevious": true,
-            "previousContentBase64": "aW1wb3J0IHsgZXhwZWN0LCB0ZXN0IH0gZnJvbSAiQHBsYXl3cmlnaHQvdGVzdCI7CmltcG9ydCB7IHJ1bkFkYXB0aXZlU2hlbGxTbW9rZSB9IGZyb20gIkBqc2tpdC1haS9zaGVsbC13ZWIvdGVzdC9hZGFwdGl2ZVNoZWxsU21va2UiOwoKcnVuQWRhcHRpdmVTaGVsbFNtb2tlKHsgdGVzdCwgZXhwZWN0IH0pOwo=",
+            "previousContentBase64": "aW1wb3J0IHsgZXhwZWN0LCB0ZXN0IH0gZnJvbSAiQHBsYXl3cmlnaHQvdGVzdCI7CmltcG9ydCB7IERFRkFVTFRfVklFV1BPUlRTLCBydW5BZGFwdGl2ZVNoZWxsU21va2VDYXNlIH0gZnJvbSAiQGpza2l0LWFpL3NoZWxsLXdlYi90ZXN0L2FkYXB0aXZlU2hlbGxTbW9rZSI7Cgp0ZXN0LmRlc2NyaWJlKCJnZW5lcmF0ZWQgYWRhcHRpdmUgc2hlbGwgc21va2UiLCAoKSA9PiB7CiAgZm9yIChjb25zdCB2aWV3cG9ydCBvZiBERUZBVUxUX1ZJRVdQT1JUUykgewogICAgdGVzdChgJHt2aWV3cG9ydC5uYW1lfSBsYXlvdXQgaGFzIHJlYWNoYWJsZSBuYXZpZ2F0aW9uIGFuZCBubyBob3Jpem9udGFsIG92ZXJmbG93YCwgYXN5bmMgKHsgcGFnZSB9KSA9PiB7CiAgICAgIGF3YWl0IHJ1bkFkYXB0aXZlU2hlbGxTbW9rZUNhc2UoeyBwYWdlLCBleHBlY3QsIHZpZXdwb3J0IH0pOwogICAgfSk7CiAgfQp9KTsK",
             "preserveOnRemove": false,
             "reason": "Install compact/medium/expanded Playwright smoke coverage for the adaptive shell.",
             "category": "shell-web",
@@ -261,8 +250,8 @@
         "migrations": []
       },
       "options": {},
-      "installedAt": "2026-07-22T18:26:39.982Z",
-      "migrationSyncVersion": "0.1.129"
+      "installedAt": "2026-07-22T22:15:48.035Z",
+      "migrationSyncVersion": "0.1.130"
     }
   },
   "managed": {
