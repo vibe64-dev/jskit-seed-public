@@ -33,7 +33,7 @@
     },
     "@jskit-ai/shell-web": {
       "packageId": "@jskit-ai/shell-web",
-      "version": "0.1.128",
+      "version": "0.1.129",
       "source": {
         "type": "npm-installed-package",
         "packagePath": "node_modules/@jskit-ai/shell-web",
@@ -44,12 +44,12 @@
           "dependencies": {
             "@jskit-ai/kernel": {
               "hadPrevious": true,
-              "previousValue": "0.1.127",
+              "previousValue": "0.1.128",
               "value": "0.x"
             },
             "@jskit-ai/shell-web": {
               "hadPrevious": true,
-              "previousValue": "0.1.128",
+              "previousValue": "0.1.129",
               "value": "0.x"
             }
           },
@@ -249,7 +249,7 @@
           {
             "path": "tests/e2e/adaptive-shell.spec.ts",
             "ownership": "app",
-            "hash": "456cbb65ebd0b97052e4e171bf87081e89b293fe67b9250af2cf876969d4eafd",
+            "hash": "e5ebd81b0b58ea445a2ace51e8ad32f00eadb0b84aa355450d4fc12e57ce1842",
             "hadPrevious": true,
             "previousContentBase64": "aW1wb3J0IHsgZXhwZWN0LCB0ZXN0IH0gZnJvbSAiQHBsYXl3cmlnaHQvdGVzdCI7CmltcG9ydCB7IHJ1bkFkYXB0aXZlU2hlbGxTbW9rZSB9IGZyb20gIkBqc2tpdC1haS9zaGVsbC13ZWIvdGVzdC9hZGFwdGl2ZVNoZWxsU21va2UiOwoKcnVuQWRhcHRpdmVTaGVsbFNtb2tlKHsgdGVzdCwgZXhwZWN0IH0pOwo=",
             "preserveOnRemove": false,
@@ -261,8 +261,8 @@
         "migrations": []
       },
       "options": {},
-      "installedAt": "2026-07-22T16:53:37.128Z",
-      "migrationSyncVersion": "0.1.128"
+      "installedAt": "2026-07-22T18:26:39.982Z",
+      "migrationSyncVersion": "0.1.129"
     }
   },
   "managed": {
